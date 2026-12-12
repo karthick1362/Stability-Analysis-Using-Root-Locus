@@ -11,12 +11,15 @@ Computer with MATLAB software
 	Save and Execute the program.
 	Click on the crossing point of the root locus to find the value of K and poles at the crossing point.
 	From the value of K, analyse the stability.
+## Theory:
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/19881320-4bed-4de9-aae6-6a22f5583caa" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/307a2084-c675-444c-ae14-28251c671f28" />
 
 ## Program: 
-<img width="1075" height="670" alt="image" src="https://github.com/user-attachments/assets/ee149985-dfdb-49b0-9ad3-d446b9f0b5f7" />
+<img width="915" height="442" alt="image" src="https://github.com/user-attachments/assets/4a66afc2-86d2-4f05-809e-6150073f4d00" />
 
 ## Output:
-<img width="1862" height="991" alt="image" src="https://github.com/user-attachments/assets/15655340-7f4b-4e90-9391-66bc706467cc" />
+<img width="697" height="556" alt="image" src="https://github.com/user-attachments/assets/8f7bd435-1f6d-4878-9b73-619c9fccdc28" />
 
 ## Result:
-Thus the root locus for the given transfer function was drawn and verified using MATLAB. The conditions for stability is stable
+Thus the root locus for the given transfer function was drawn and verified using MATLAB. The conditions for stability is 0<K<68.78
